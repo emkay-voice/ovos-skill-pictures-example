@@ -1,4 +1,4 @@
-# Pictures on the screen
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Pictures on the screen
 
 Say **"show me a dog"** or **"show me a cat"**: the skill asks a free web
 service for a random picture and shows it on the device's screen – in all
@@ -71,3 +71,7 @@ store's nightly test does the rest – <https://dev.emkay.ai/#store>.
 
 More on writing skills:
 [the OpenVoiceOS technical manual](https://openvoiceos.github.io/ovos-technical-manual/).
+
+## License
+
+Apache-2.0
